@@ -1,0 +1,74 @@
+
+  Obs  AGE  SALARY  DEPARTMENT  REGION
+-----  ---  ------  ----------  ------
+    1   25   45000  Sales       North
+    2   30   62000  HR          East
+    3   22   38000  IT          West
+    4   45   95000  Finance     North
+    5   28   51000  Sales       South
+    6   35   73000  IT          East
+    7   40   88000  Finance     West
+    8   27   47000  HR          North
+    9   33   67000  IT          South
+   10   50  105000  Finance     East
+
+... 10 more observations (showing 10 of 20)
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: df
+Observations:  20
+Variables:     4
+
+Variables (in alphabetical order):
+
+  #  Variable    Type    Len  Format  Label
+---  ----------  ----  -----  ------  ----------
+  1  age          Num      8          age
+  2  department  Char    200          department
+  3  region      Char    200          region
+  4  salary       Num      8          salary
+
+-------------------------------------------------------------------------------
+
+                                                  The MEANS Procedure
+
+ Variable           N   N Miss     Minimum   Lower Quartile        Mean      Median   Upper Quartile   95th Pctl     Maximum
+ ---------------------------------------------------------------------------------------------------------------------------
+ __NUMERIC__        .        .           .                .           .           .                .           .           .
+ ---------------------------------------------------------------------------------------------------------------------------
+
+                                                   The FREQ Procedure
+
+                                        Cumulative    Cumulative
+department    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------
+Finance               5     25.00            5        25.00
+HR                    5     25.00           10        50.00
+IT                    5     25.00           15        75.00
+Sales                 5     25.00           20       100.00
+                    The CORR Procedure
+                         2 Variables:    age   salary
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+age             20     33.50000      8.46354      670.00000     22.00000      50.00000
+salary          20  67350.00000  21146.79271  1347000.00000  38000.00000  105000.00000
+   Pearson Correlation Coefficients, N = 20
+          Prob > |r| under H0: Rho=0
+                 age    salary
+--------  --------  --------
+age        1.00000   0.99263
+              .       <.0001
+salary     0.99263   1.00000
+            <.0001      .
+                                                  The MEANS Procedure
+
+ Variable    Skewness       Kurtosis
+ -----------------------------------
+ age        0.5000485     -0.7822620
+ salary     0.2544274     -1.2191389
+ -----------------------------------
+

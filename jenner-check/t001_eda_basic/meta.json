@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_eda_basic",
+  "source_file": "EDA_with_SAS.sas",
+  "source_blob_sha": "7f84685407bbce622b7911f513e4047c4e27ef59",
+  "source_commit": "27c49375c8c979e47ac26818b1e4b45a6bbf66ea",
+  "tier": "mock_data",
+  "notes": "EDA tutorial script from EDA_with_Python_and_SAS.sas. External PROC IMPORT replaced with inline DATALINES (20 rows: age, salary, department, region). VAR statement in PROC FREQ changed to TABLES (SAS syntax), explicit variable list added to PROC CORR and PROC MEANS skew/kurt to avoid _NUMERIC_ array artefacts. All 7 EDA steps run: PROC PRINT, PROC CONTENTS, PROC MEANS (stats), PROC FREQ (categorical), DATA ARRAY (missing->0), PROC CORR (correlation heatmap), PROC MEANS (skewness/kurtosis)."
+}

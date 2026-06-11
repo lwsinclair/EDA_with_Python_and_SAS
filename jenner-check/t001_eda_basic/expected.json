@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-06-11T21:09:37Z",
+  "_captured_run_id": "r_019eb884920370d198224b9d294e9e31",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 20 rows from DATALINES.",
+    "NOTE: PROC PRINT completed: 10 observations printed, 4 variables",
+    "NOTE: PROC CONTENTS completed: 20 observations, 4 variables",
+    "NOTE: PROC CORR ODS Graphics generated."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
